@@ -60,7 +60,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          DATE_TO: "2027-01-31"
+          DATE_TO: "2027-08-31"
           HEARTBEAT_HOUR: "9"
           LOG_LEVEL: INFO
           # En CI no tiene sentido mandar el screenshot: el archivo se pierde
