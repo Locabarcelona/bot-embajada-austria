@@ -3,13 +3,6 @@
   "known_slots": [],
   "checks": [
     {
-      "ts": "2026-12-31T10:00:07.444626+00:00",
-      "status": "ok",
-      "slot_count": 0,
-      "new_count": 0,
-      "weeks_scanned": 30
-    },
-    {
       "ts": "2026-12-31T17:46:44.063443+00:00",
       "status": "ok",
       "slot_count": 0,
@@ -29,15 +22,24 @@
       "slot_count": 0,
       "new_count": 0,
       "weeks_scanned": 30
+    },
+    {
+      "ts": "2027-01-01T12:02:32.138040+00:00",
+      "status": "error",
+      "slot_count": 0,
+      "new_count": 0,
+      "weeks_scanned": 0,
+      "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
     }
   ],
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "last_check": {
-    "ts": "2027-01-01T03:32:36.723178+00:00",
-    "status": "ok",
+    "ts": "2027-01-01T12:02:32.138040+00:00",
+    "status": "error",
     "slot_count": 0,
     "new_count": 0,
-    "weeks_scanned": 30
+    "weeks_scanned": 0,
+    "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
   },
   "last_success": {
     "ts": "2027-01-01T03:32:36.723178+00:00",
@@ -46,7 +48,7 @@
     "new_count": 0,
     "weeks_scanned": 30
   },
-  "last_heartbeat_date": "2026-12-31",
+  "last_heartbeat_date": "2027-01-01",
   "last_structure_alert": "2026-08-07T11:42:33.771880+00:00",
   "last_failure_alert": "2026-09-08T02:44:16.237988+00:00",
   "halted": false,
